@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lunar Sword — Dong Ta - Game Programmer/Designer</title>
+  <meta name="description" content="Lunar Sword, a 2D turn-based roguelike RPG in a custom C++ engine. Programming by Dong Ta.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Poppins:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header, same on every page -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="index.html">Dong Ta - Game Programmer/Designer</a>
+      <nav class="site-nav">
+        <a href="https://www.linkedin.com/in/dong-ta-00a99b276" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+      <details class="menu">
+        <summary aria-label="Open menu"></summary>
+        <div class="menu-panel">
+          <a href="https://www.linkedin.com/in/dong-ta-00a99b276" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-white project-intro">
+      <div class="wrap grid">
+        <div class="project-text">
+          <h2>Lunar Sword</h2>
+          <p class="info">Platform: PC | Engine: Custom C++ | Development Time: 9 Months | Team Size: 7<br>Play Time: 15- 20 minutes | Role: Programmer</p>
+          <p>A 2D turn-based RPG where you create a party of up to 3 adventurers and battle enemies, unlocking new skills as you progress.</p>
+          <p>Contributions:</p>
+          <ul>
+            <li>Developed different parts of the engine such as the components for the ECS (Entity Component System) architecture, collision detection, player behaviors, and telemetry.</li>
+            <li>Implemented various parts of gameplay such as the turn-based player interaction/gameplay and quick time events</li>
+          </ul>
+          <a class="button" href="https://www.dropbox.com/scl/fi/hz52c9rgv5toy7tp37il6/LunarSword_setup.exe?rlkey=t9wdjbaw9j1gw5cul91weosao&amp;dl=0" target="_blank" rel="noopener">Download</a>
+        </div>
+        <div class="project-media">
+          <div class="video-frame">
+            <iframe src="https://www.youtube.com/embed/nhzNrqPzWgc" title="Lunar Sword trailer" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="page-white">
+      <section class="wrap grid feature">
+        <img class="engine-img" src="img/lunar-sword/engine-screenshot.webp" alt="Engine code screenshot" width="1040" height="764" loading="lazy">
+        <div class="text engine-text">
+          <h3>Engine</h3>
+          <p>Our game engine was built from the ground up using the ECS (Entity Component System) architecture. Created some of the systems used for the engine, as well as the objects to be used by these systems (such as physics and transform component)</p>
+        </div>
+      </section>
+
+      <section class="wrap grid feature">
+        <div class="text entity-text">
+          <h3>Entity Deserialized</h3>
+          <p>Each entity or game object is deserialized in a json file, and its data is read in whenever needed.</p>
+          <p>This not only allows designers to be able to create game objects and edit their parameters easily without needing to understand programming, it also allows us to make quick edits to its parameters (such as its transform or physics component parameters) without having to recompile the entire build.</p>
+        </div>
+        <!-- Looping video replaces the old 14.6 MB GIF -->
+        <video class="entity-img" src="img/lunar-sword/entity-deserialized.mp4" poster="img/lunar-sword/entity-deserialized-poster.webp" width="864" height="864" autoplay muted loop playsinline aria-label="Entity JSON animation"></video>
+      </section>
+
+      <section class="wrap grid feature">
+        <img class="telemetry-img" src="img/lunar-sword/telemetry-system-screenshot.webp" alt="Telemetry output screenshot" width="1226" height="926" loading="lazy">
+        <div class="text telemetry-text">
+          <h3>Telemetry System</h3>
+          <p>Implemented a telemetry system that tracks all relevant data during gameplay and writes it to a text file. This allows us to identify issues relating to balancing, bugs, or AI behaviors.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer, same on every page -->
+  <footer class="site-footer">
+    <div class="wrap grid">
+      <p class="footer-name">Dong Ta</p>
+      <p class="footer-contact"><a href="mailto:d.ta12112001@gmail.com">d.ta12112001@gmail.com</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
