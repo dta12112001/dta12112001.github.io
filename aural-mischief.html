@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aural Mischief — Dong Ta - Game Programmer/Designer</title>
+  <meta name="description" content="Aural Mischief, a rhythm action platformer in a custom C++ engine. Enemy AI programming by Dong Ta.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Poppins:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header, same on every page -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="index.html">Dong Ta</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#about">About</a>
+        <a href="assets/files/Dong-Ta-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="https://github.com/dta12112001/ProgrammingPortfolio" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/dong-ta-00a99b276" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+      <details class="menu" onclick="if (event.target.closest('a')) this.open = false">
+        <summary aria-label="Open menu"></summary>
+        <div class="menu-panel">
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#about">About</a>
+          <a href="assets/files/Dong-Ta-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="https://github.com/dta12112001/ProgrammingPortfolio" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/dong-ta-00a99b276" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-white project-intro">
+      <div class="wrap grid">
+        <div class="project-text">
+          <h2>Aural Mischief</h2>
+          <p class="info">Platform: PC | Engine: Mitosis (custom C++) | Development Time: 4 Months<br>Role: AI Programmer, additional engine and gameplay programming</p>
+          <p>A rhythm action platformer where you play a guitar-wielding hero, and attacks on the beat deal more damage.</p>
+          <p>Contributions:</p>
+          <ul>
+            <li>Built the enemy AI framework, based on goal-oriented action planning (GOAP)</li>
+            <li>Programmed the slug, drone, sentry and boss enemies</li>
+            <li>Wrote engine systems for action lists, JSON serialization, animation, camera and audio components</li>
+          </ul>
+        </div>
+        <div class="project-media wide">
+          <img src="img/aural-mischief/title.jpg" alt="Aural Mischief title screen" width="1600" height="899">
+        </div>
+      </div>
+    </section>
+
+    <div class="page-white">
+      <section class="wrap grid feature">
+        <img class="shot-left" src="img/aural-mischief/sentry-drone.jpg" alt="The player dodging a sentry's missile with a drone and a slug nearby" width="1600" height="899" loading="lazy">
+        <div class="text text-right">
+          <h3>Enemy AI</h3>
+          <p>Enemies plan instead of following a fixed script. The planner looks at the current situation, tries out short chains of actions, and picks the one that best fits that enemy's preferences.</p>
+          <p>Each action is a separate class, so one framework drives everything from a patrolling slug to the boss. Limits on search depth and size keep planning affordable.</p>
+        </div>
+      </section>
+
+      <section class="wrap grid feature">
+        <div class="text text-left">
+          <h3>Boss Fight</h3>
+          <p>I designed and programmed the boss's three attacks and timed them to the music.</p>
+          <p>Rhythm matters on defense too: hit an enemy projectile on the beat and you knock it away.</p>
+        </div>
+        <img class="shot-right" src="img/aural-mischief/boss.jpg" alt="The player facing the piano-playing boss" width="1600" height="899" loading="lazy">
+      </section>
+
+      <section class="wrap grid feature">
+        <img class="shot-left" src="img/aural-mischief/engine-editor.jpg" alt="The Mitosis engine editor running the game with collision shapes and AI logs visible" width="1600" height="933" loading="lazy">
+        <div class="text text-right">
+          <h3>Engine Systems</h3>
+          <p>My action list system queues moves, rotations and scaling over time, one after another or all at once, with easing and speed control. I later brought it into our next engine, Mjolnir.</p>
+          <p>I also wrote the JSON code that saves and loads game objects and their components.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Footer, same on every page -->
+  <footer class="site-footer">
+    <div class="wrap grid">
+      <p class="footer-name">Dong Ta</p>
+      <p class="footer-contact"><a href="mailto:d.ta12112001@gmail.com">d.ta12112001@gmail.com</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

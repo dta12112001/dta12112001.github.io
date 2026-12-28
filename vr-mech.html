@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kinetic Driver Manticore — Dong Ta - Game Programmer/Designer</title>
+  <meta name="description" content="Kinetic Driver Manticore, a VR mech game in Unreal Engine. Weapon controls and event scripting by Dong Ta.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Poppins:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header, same on every page -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="index.html">Dong Ta</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#about">About</a>
+        <a href="assets/files/Dong-Ta-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="https://github.com/dta12112001/ProgrammingPortfolio" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/dong-ta-00a99b276" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+      <details class="menu" onclick="if (event.target.closest('a')) this.open = false">
+        <summary aria-label="Open menu"></summary>
+        <div class="menu-panel">
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#about">About</a>
+          <a href="assets/files/Dong-Ta-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="https://github.com/dta12112001/ProgrammingPortfolio" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/dong-ta-00a99b276" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-white project-intro">
+      <div class="wrap grid">
+        <div class="project-text">
+          <h2>Kinetic Driver Manticore</h2>
+          <p class="info">Platform: VR | Engine: Unreal Engine (C++ and Blueprints)<br>Role: Gameplay Programmer</p>
+          <p>A VR game where you climb into the cockpit and pilot a mech.</p>
+          <p>Contributions:</p>
+          <ul>
+            <li>Prototyped and implemented the mech's weapon controls, including the rocket launcher and the railgun/sniper rifle</li>
+            <li>Built an action list system in C++ that lets designers script events in Blueprints</li>
+          </ul>
+        </div>
+        <div class="project-media wide">
+          <img src="img/home/vr-mech-game-header-capsule.webp" alt="Kinetic Driver Manticore title art: a Paragon Mining tower seen through a space station window" width="920" height="430">
+        </div>
+      </div>
+    </section>
+
+    <div class="page-white">
+      <section class="wrap grid feature notes">
+        <div class="note">
+          <h3>Made for Designers</h3>
+          <p>Designers drop a manager into the level, then add actions from Blueprints: move, rotate, scale or play a sound.</p>
+          <p>Each action has a target, goal, delay, duration and easing curve, so a sequence can be built without writing code.</p>
+        </div>
+        <div class="note">
+          <h3>In Order or All at Once</h3>
+          <p>Actions run together by default. Marking one as blocking makes the actions after it wait until it finishes.</p>
+          <p>Group IDs limit what gets blocked, so separate sequences can run side by side.</p>
+        </div>
+        <div class="note">
+          <h3>Easy to Extend</h3>
+          <p>A base class handles timing and easing. New actions inherit from it and only describe what changes.</p>
+          <p>I later built action lists into two custom C++ engines, for <a href="aural-mischief.html">Aural Mischief</a> and the <a href="flight-sim.html">Flight Simulator</a>.</p>
+        </div>
+      </section>
+    </div>
+
+    <section class="playthrough">
+      <div class="wrap">
+        <h2>Action List Walkthrough</h2>
+      </div>
+      <div class="wrap grid">
+        <div class="video-frame">
+          <iframe src="https://www.youtube.com/embed/rKNuIqVXT74" title="Unreal Engine C++ - Action List System" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer, same on every page -->
+  <footer class="site-footer">
+    <div class="wrap grid">
+      <p class="footer-name">Dong Ta</p>
+      <p class="footer-contact"><a href="mailto:d.ta12112001@gmail.com">d.ta12112001@gmail.com</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>

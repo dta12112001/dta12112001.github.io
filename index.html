@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Dong Ta - Game Programmer/Designer</title>
-  <meta name="description" content="Game projects and coding portfolio of Dong Ta, gameplay programmer and game designer.">
+  <title>Dong Ta - Gameplay and Engine Programmer</title>
+  <meta name="description" content="Portfolio of Dong Ta, a gameplay and engine programmer working on AI, UI, audio and tools in C++ and Unreal.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Poppins:ital,wght@0,400;0,700;1,400;1,700&display=swap">
@@ -15,13 +15,21 @@
   <!-- Header, same on every page -->
   <header class="site-header">
     <div class="wrap">
-      <a class="site-title" href="index.html">Dong Ta - Game Programmer/Designer</a>
-      <nav class="site-nav">
+      <a class="site-title" href="index.html">Dong Ta</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#about">About</a>
+        <a href="assets/files/Dong-Ta-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="https://github.com/dta12112001/ProgrammingPortfolio" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/dong-ta-00a99b276" target="_blank" rel="noopener">LinkedIn</a>
       </nav>
-      <details class="menu">
+      <details class="menu" onclick="if (event.target.closest('a')) this.open = false">
         <summary aria-label="Open menu"></summary>
         <div class="menu-panel">
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#about">About</a>
+          <a href="assets/files/Dong-Ta-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="https://github.com/dta12112001/ProgrammingPortfolio" target="_blank" rel="noopener">GitHub</a>
           <a href="https://www.linkedin.com/in/dong-ta-00a99b276" target="_blank" rel="noopener">LinkedIn</a>
         </div>
       </details>
@@ -29,63 +37,95 @@
   </header>
 
   <main>
-    <section class="home-top">
-      <div class="wrap grid">
-        <h1>Game Projects Down Here</h1>
-        <h1><a href="https://github.com/dta12112001/ProgrammingPortfolio">Click to View Coding Projects</a></h1>
+    <section class="hero" id="about">
+      <div class="wrap">
+        <div class="hero-text">
+          <h1>Dong Ta</h1>
+          <p class="pitch">Gameplay and engine programmer. I build AI, UI, audio and tools in C++ and Unreal.</p>
+          <p>I’m studying for a master’s in Computer Science at DigiPen Institute of Technology, where I also earned my bachelor’s in Computer Science and Game Design. On team projects I’ve written enemy AI for a rhythm platformer, weapon controls for a VR mech, and the UI, audio and editor tools behind a flight simulator.</p>
+          <p>Graduating April 2027.</p>
+          <div class="hero-links">
+            <a class="button solid" href="assets/files/Dong-Ta-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+            <a class="button" href="mailto:d.ta12112001@gmail.com">Email me</a>
+            <a class="button" href="https://github.com/dta12112001/ProgrammingPortfolio" target="_blank" rel="noopener">GitHub</a>
+            <a class="button" href="https://www.linkedin.com/in/dong-ta-00a99b276" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+        </div>
+        <img class="hero-photo" src="img/home/dong-ta-portrait.webp" alt="Portrait of Dong Ta" width="640" height="640">
       </div>
     </section>
 
-    <div class="banners">
-      <section class="banner slant-down" style="background-image: linear-gradient(rgba(0,0,0,.15), rgba(0,0,0,.15)), url('img/home/vr-mech-game-header-capsule.webp')">
-        <div class="wrap grid">
-          <h2 class="left">VR Mech Game</h2>
-          <div class="video">
-            <div class="video-frame">
-              <iframe src="https://www.youtube.com/embed/rKNuIqVXT74" title="Unreal Engine C++ - Action List System" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <section class="projects" id="projects">
+      <div class="wrap">
+        <h2>Projects</h2>
+        <div class="cards">
+          <a class="card" href="flight-sim.html">
+            <img src="img/flight-sim/flight-hud.jpg" alt="" width="1280" height="720">
+            <div class="card-text">
+              <h3>Flight Simulator</h3>
+              <p class="role">Audio, UI and Tools Programmer | Custom C++ engine</p>
+              <p>Wwise integration, in-game UI, cockpit displays and editor tools for a 3D engine our team built.</p>
             </div>
-          </div>
+          </a>
+          <a class="card" href="aural-mischief.html">
+            <img src="img/aural-mischief/sentry-drone.jpg" alt="" width="1600" height="899">
+            <div class="card-text">
+              <h3>Aural Mischief</h3>
+              <p class="role">AI Programmer | Custom C++ engine</p>
+              <p>Enemy AI that plans its own actions, plus a boss fight timed to the music, in a rhythm action platformer.</p>
+            </div>
+          </a>
+          <a class="card" href="vr-mech.html">
+            <img class="crop-left" src="img/home/vr-mech-game-header-capsule.webp" alt="" width="920" height="430">
+            <div class="card-text">
+              <h3>Kinetic Driver Manticore</h3>
+              <p class="role">Gameplay Programmer | Unreal Engine, VR</p>
+              <p>Rocket launcher and railgun controls for a VR mech, and an event scripting system for designers.</p>
+            </div>
+          </a>
+          <a class="card" href="lunar-sword.html">
+            <img class="crop-left" src="img/home/lunar-sword-thumbnail.webp" alt="" width="1500" height="500" loading="lazy">
+            <div class="card-text">
+              <h3>Lunar Sword</h3>
+              <p class="role">Programmer | Custom C++ engine</p>
+              <p>Turn-based combat, collision detection and telemetry for a roguelike RPG.</p>
+            </div>
+          </a>
         </div>
-      </section>
 
-      <section class="banner slant-up" style="background-image: linear-gradient(rgba(0,0,0,.15), rgba(0,0,0,.15)), url('img/home/pcg-thumbnail.webp')">
-        <div class="wrap grid">
-          <h2 class="left"><a href="pcg.html">Procedurally Generated Top-Down Shooter</a></h2>
+        <h2 class="more">More projects</h2>
+        <div class="cards small">
+          <a class="card" href="goap.html">
+            <img class="crop-goap" src="img/home/goap-thumbnail.webp" alt="" width="1500" height="300" loading="lazy">
+            <div class="card-text">
+              <h3>GOAP Research</h3>
+              <p class="role">Research paper and demo | Unity</p>
+              <p>A variation on goal-oriented AI planning that gives each agent its own preferences.</p>
+            </div>
+          </a>
+          <a class="card" href="pcg.html">
+            <img src="img/home/pcg-thumbnail.webp" alt="" width="1280" height="720" loading="lazy">
+            <div class="card-text">
+              <h3>PCG Shooter</h3>
+              <p class="role">Playable demo | Unity</p>
+              <p>A top-down shooter with new maps each run, built with cellular automata and Perlin noise.</p>
+            </div>
+          </a>
+          <a class="card" href="somniphobia.html">
+            <img src="img/home/somniphobia-thumbnail.webp" alt="" width="1500" height="844" loading="lazy">
+            <div class="card-text">
+              <h3>Somniphobia</h3>
+              <p class="role">Sound Designer and Gameplay Programmer | Released on Steam</p>
+              <p>Sound design, plus melee and gun combat, for a fixed-camera survival horror game in Unreal Engine.</p>
+            </div>
+          </a>
         </div>
-      </section>
-
-      <section class="banner slant-down" style="background-image: linear-gradient(rgba(0,0,0,.15), rgba(0,0,0,.15)), url('img/home/goap-thumbnail.webp')">
-        <div class="wrap grid">
-          <h2 class="left"><a href="goap.html">Goal Oriented Action Planning AI</a></h2>
-        </div>
-      </section>
-
-      <section class="banner slant-up" style="background-image: linear-gradient(rgba(0,0,0,.15), rgba(0,0,0,.15)), url('img/home/lunar-sword-thumbnail.webp')">
-        <div class="wrap grid">
-          <h2 class="lunar"><a href="lunar-sword.html">Turn-Based Roguelike RPG</a></h2>
-        </div>
-      </section>
-
-      <section class="banner somni" style="background-image: linear-gradient(rgba(0,0,0,.15), rgba(0,0,0,.15)), url('img/home/somniphobia-thumbnail.webp')">
-        <div class="wrap grid">
-          <h2 class="right"><a href="somniphobia.html">Fixed-Camera Horror Survival Game</a></h2>
-        </div>
-      </section>
-    </div>
-
-    <section class="intro">
-      <div class="wrap grid">
-        <div class="intro-photo">
-          <img src="img/home/dong-ta-portrait.webp" alt="Portrait of Dong Ta" width="640" height="640">
-        </div>
-        <p class="intro-label">Intro</p>
-        <p class="intro-text">I’m a gameplay programmer currently at DigiPen Institute of Technology pursuing Computer Science and Game Design.</p>
       </div>
     </section>
 
     <section class="contact">
       <div class="wrap">
-        <h1><a href="mailto:d.ta12112001@gmail.com">Get in Touch.</a></h1>
+        <h2><a href="mailto:d.ta12112001@gmail.com">Get in Touch.</a></h2>
       </div>
     </section>
   </main>

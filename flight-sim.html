@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Flight Simulator — Dong Ta - Game Programmer/Designer</title>
+  <meta name="description" content="A flight simulator in Mjolnir, a custom C++ and Vulkan engine. Audio, UI and tools programming by Dong Ta.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&family=Poppins:ital,wght@0,400;0,700;1,400;1,700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header, same on every page -->
+  <header class="site-header">
+    <div class="wrap">
+      <a class="site-title" href="index.html">Dong Ta</a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="index.html#projects">Projects</a>
+        <a href="index.html#about">About</a>
+        <a href="assets/files/Dong-Ta-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+        <a href="https://github.com/dta12112001/ProgrammingPortfolio" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/dong-ta-00a99b276" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+      <details class="menu" onclick="if (event.target.closest('a')) this.open = false">
+        <summary aria-label="Open menu"></summary>
+        <div class="menu-panel">
+          <a href="index.html#projects">Projects</a>
+          <a href="index.html#about">About</a>
+          <a href="assets/files/Dong-Ta-Resume.pdf" target="_blank" rel="noopener">Resume</a>
+          <a href="https://github.com/dta12112001/ProgrammingPortfolio" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/dong-ta-00a99b276" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-white project-intro">
+      <div class="wrap grid">
+        <div class="project-text">
+          <h2>Flight Simulator</h2>
+          <p class="info">Platform: PC | Engine: Mjolnir (custom C++, Vulkan) | 2026, in development<br>Role: Audio, UI and Tools Programmer</p>
+          <p>Fly a light jet over a volcanic island: take off, follow the guides, and land as close to the line as you can. It runs on Mjolnir, a 3D engine our team built with an ECS, Jolt physics and Lua scripting.</p>
+          <p>Contributions:</p>
+          <ul>
+            <li>Integrated Wwise into the engine</li>
+            <li>Built the in-game UI system, then used it for the HUD, minimap and cockpit displays</li>
+            <li>Implemented the editor's undo/redo system</li>
+            <li>Built the tool that packages a game into a standalone build</li>
+          </ul>
+        </div>
+        <div class="project-media wide">
+          <img src="img/flight-sim/flight-hud.jpg" alt="Jet flying over the island coast with airspeed, altitude, flaps, trim and minimap on the HUD" width="1280" height="720">
+        </div>
+      </div>
+    </section>
+
+    <div class="page-white">
+      <section class="wrap grid feature">
+        <img class="shot-left" src="img/flight-sim/cockpit-displays.jpg" alt="Cockpit view with a working attitude display and moving map" width="1280" height="720" loading="lazy">
+        <div class="text text-right">
+          <h3>HUD and Cockpit Displays</h3>
+          <p>The flight HUD, minimap and cockpit screens are Lua scripts that read live data from the aircraft. In the cockpit, the UI is projected onto the corners of each physical screen.</p>
+          <p>To support the minimap, I extended the renderer so a camera can draw into its own image, and added an orthographic camera to look down on the island.</p>
+        </div>
+      </section>
+
+      <section class="wrap grid feature">
+        <div class="text text-left">
+          <h3>Game UI System</h3>
+          <p>An immediate-mode UI built separately from the editor, so games run without it. Screens draw through a small backend interface, which means only one part of the code knows about ImGui.</p>
+          <p>Mouse, keyboard and gamepad all arrive as named actions, and each widget names its neighbors for predictable menu navigation. Layouts scale with the screen height.</p>
+        </div>
+        <img class="shot-right" src="img/flight-sim/pause-menu.jpg" alt="Pause menu drawn on the pilot's display" width="1280" height="720" loading="lazy">
+      </section>
+
+      <section class="wrap grid feature notes">
+        <div class="note">
+          <h3>Wwise Audio</h3>
+          <p>I integrated Wwise and wrote the first version of the audio module: sound banks, 3D emitters and listeners, music, and real-time parameters.</p>
+          <p>Larger banks load in the background, and music waits until its bank is ready. Players get separate music and effects volumes that save between sessions.</p>
+        </div>
+        <div class="note">
+          <h3>Editor Undo/Redo</h3>
+          <p>I designed the command history and the first set of undoable edits: creating, deleting and moving objects, and changing their components.</p>
+          <p>Dragging a value counts as one step, and deleted objects come back with their children.</p>
+        </div>
+        <div class="note">
+          <h3>Game Builds</h3>
+          <p>A command-line tool and editor window that compile, cook and package a game into a folder that's ready to run.</p>
+          <p>Builds run in the background with progress and error reporting. The screenshots on this page come from a packaged build.</p>
+        </div>
+      </section>
+
+      <p class="wrap credit">Airfield and terrain are modified from Activision's Caldera data set, used under its non-commercial license.</p>
+    </div>
+  </main>
+
+  <!-- Footer, same on every page -->
+  <footer class="site-footer">
+    <div class="wrap grid">
+      <p class="footer-name">Dong Ta</p>
+      <p class="footer-contact"><a href="mailto:d.ta12112001@gmail.com">d.ta12112001@gmail.com</a></p>
+    </div>
+  </footer>
+
+</body>
+</html>
